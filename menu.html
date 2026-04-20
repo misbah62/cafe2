@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu | The Digital Trattoria</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#fff1e7",
+                        "on-surface": "#2c1601",
+                        "surface-container-highest": "#ffdcbe",
+                        "on-primary-fixed-variant": "#6e381b",
+                        "tertiary-container": "#b3b3b3",
+                        "primary-fixed": "#ffdbcb",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-dim": "#fed2ab",
+                        "on-secondary-fixed": "#2c1601",
+                        "on-background": "#2c1601",
+                        "primary-fixed-dim": "#ffb691",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#8a4f2f",
+                        "secondary-container": "#fed2ab",
+                        "inverse-on-surface": "#ffeee1",
+                        "primary-container": "#eda27c",
+                        "secondary-fixed-dim": "#e9bf98",
+                        "on-primary-fixed": "#341100",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#454545",
+                        "surface-container": "#ffeada",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#785839",
+                        "surface-container-high": "#ffe3cc",
+                        "on-secondary-fixed-variant": "#5e4123",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#ffdcbe",
+                        "on-secondary-container": "#795939",
+                        "inverse-surface": "#442b0f",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-surface-variant": "#53443d",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "outline-variant": "#d8c2b9",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#6c3719",
+                        "outline": "#85736b",
+                        "background": "#fff8f5",
+                        "inverse-primary": "#ffb691",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdcbe",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5e5e5e",
+                        "surface": "#fff8f5",
+                        "primary": "#8a4f2f",
+                        "surface-bright": "#fff8f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fff8f5]/80 dark:bg-stone-950/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<span class="font-serif text-2xl font-bold text-[#2c1601] dark:text-[#fff8f5]">The Digital Trattoria</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 font-sans tracking-wide uppercase text-xs hover:text-[#8a4f2f] transition-colors duration-300" href="#">Home</a>
+<a class="text-[#8a4f2f] dark:text-[#eda27c] border-b-2 border-[#8a4f2f] pb-1 font-sans tracking-wide uppercase text-xs" href="#">Menu</a>
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 font-sans tracking-wide uppercase text-xs hover:text-[#8a4f2f] transition-colors duration-300" href="#">About</a>
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 font-sans tracking-wide uppercase text-xs hover:text-[#8a4f2f] transition-colors duration-300" href="#">Locations</a>
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 font-sans tracking-wide uppercase text-xs hover:text-[#8a4f2f] transition-colors duration-300" href="#">Catering</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-sans text-xs tracking-widest uppercase font-semibold shadow-[inset_0_2px_4px_rgba(0,0,0,0.1)] active:opacity-80 transition-all">
+                Order Now
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<header class="px-8 max-w-screen-xl mx-auto mb-20 text-center">
+<span class="text-primary font-sans text-xs tracking-[0.3em] uppercase mb-4 block">Seasonal Selection</span>
+<h1 class="text-6xl md:text-8xl font-bold tracking-tight text-on-surface mb-6">Il Menu</h1>
+<p class="text-on-surface-variant max-w-2xl mx-auto font-body text-lg leading-relaxed italic">
+                From the golden fields of Puglia to our marble counters. Every strand is hand-rolled, every sauce is simmered with patience.
+            </p>
+</header>
+<!-- Fresh Pasta (The Star) - Bento Style -->
+<section class="px-8 max-w-screen-2xl mx-auto mb-32">
+<div class="flex items-center justify-between mb-12 border-b border-outline-variant/20 pb-4">
+<h2 class="text-4xl font-headline italic">Fresh Pasta</h2>
+<span class="font-sans text-xs uppercase tracking-widest text-on-surface-variant">La Stella della Casa</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Main Featured Item -->
+<div class="md:col-span-8 relative group overflow-hidden rounded-xl bg-surface-container-low h-[500px]">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="close-up of artisan silk handkerchief pasta with wild mushroom ragu and fresh herbs on a rustic ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO5bMgM_-4K2tqg7qF6iIWv-t9oOYQKLb3ykOPAvUu-r9JT1Qy4NeBaMh3WwHj0IwCGHDVmNpl3vF7xQlTnnlPP6j1R0AY_EGaY-NL4Tn0ZB9wR1qPe34WuVlL9jUSJwBy1fkBnPoFsZQL8laIP-5BFW3O8t-IIU1g24A7iUxH--ppITfTI6Mn2WdKha9zq0aYvYDJKKSQqH-x6YWDj89rTudGEs27VIn2mlDaMDxP5kDoHZ5Z1gyojEjk2I1FKMDamylQFSJyN4w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10">
+<div class="backdrop-blur-md bg-primary-container/80 text-on-primary-container px-4 py-1 rounded-full text-xs font-bold w-fit mb-4 uppercase tracking-widest">Signature</div>
+<h3 class="text-4xl text-white font-headline mb-2">Wild Mushroom Pappardelle</h3>
+<p class="text-white/80 max-w-md mb-6 font-body">Hand-cut wide ribbon pasta, porcini &amp; cremini ragu, truffle essence, shaved 24-month Parmigiano-Reggiano.</p>
+<span class="text-2xl text-primary-fixed font-serif">$28</span>
+</div>
+</div>
+<!-- Secondary Item -->
+<div class="md:col-span-4 bg-surface-container-highest p-8 rounded-xl flex flex-col justify-center">
+<div class="mb-6">
+<span class="text-primary text-xs font-bold uppercase tracking-widest">Traditional</span>
+<h3 class="text-3xl font-headline mt-2">Cacio e Pepe</h3>
+<p class="text-on-surface-variant mt-3 text-sm leading-relaxed">Tonnarelli pasta, toasted black peppercorns, Pecorino Romano DOP. Simple, perfect.</p>
+<div class="mt-4 flex items-center gap-3">
+<span class="text-xl font-serif text-primary">$22</span>
+<span class="text-[10px] border border-outline px-2 py-0.5 rounded-full text-outline uppercase font-bold">GF Available</span>
+</div>
+</div>
+<div class="h-px bg-outline-variant/30 w-full my-6"></div>
+<div>
+<span class="text-primary text-xs font-bold uppercase tracking-widest">From the Sea</span>
+<h3 class="text-3xl font-headline mt-2">Linguine al Limone</h3>
+<p class="text-on-surface-variant mt-3 text-sm leading-relaxed">Blue crab, Amalfi lemon zest, chili flakes, bottarga breadcrumbs.</p>
+<div class="mt-4 flex items-center gap-3">
+<span class="text-xl font-serif text-primary">$31</span>
+</div>
+</div>
+</div>
+<!-- Small Grid Items -->
+<div class="md:col-span-4 bg-surface-container-low p-8 rounded-xl">
+<h3 class="text-2xl font-headline">Pumpkin Tortelloni</h3>
+<p class="text-on-surface-variant mt-2 text-sm">Brown butter, crispy sage, crushed amaretti cookies.</p>
+<span class="block mt-4 text-lg font-serif text-primary">$26</span>
+</div>
+<div class="md:col-span-4 bg-surface-container p-8 rounded-xl">
+<h3 class="text-2xl font-headline">Rigatoni Carbonara</h3>
+<p class="text-on-surface-variant mt-2 text-sm">Crispy guanciale, farm eggs, pecorino, cracked pepper.</p>
+<span class="block mt-4 text-lg font-serif text-primary">$24</span>
+</div>
+<div class="md:col-span-4 bg-surface-container-highest p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<h3 class="text-2xl font-headline">Oxtail Gnocchi</h3>
+<p class="text-on-surface-variant mt-2 text-sm">Potato pillows, 12-hour braised oxtail, gremolata.</p>
+<span class="block mt-4 text-lg font-serif text-primary">$29</span>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-9xl text-on-surface/5 opacity-10 rotate-12">restaurant</span>
+</div>
+</div>
+</section>
+<!-- Appetizers & Sides - Two Column Asymmetric -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-screen-xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
+<!-- Appetizers -->
+<div>
+<h2 class="text-4xl font-headline italic mb-12 border-b border-outline-variant/40 pb-4">Antipasti</h2>
+<div class="space-y-10">
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="text-xl font-semibold font-body text-on-surface group-hover:text-primary transition-colors">Burrata e Pesca</h4>
+<span class="text-lg font-serif">$18</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Creamy burrata, grilled peaches, aged balsamic, toasted pistachios.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="text-xl font-semibold font-body text-on-surface group-hover:text-primary transition-colors">Crispy Artichokes</h4>
+<span class="text-lg font-serif">$16</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Fried Roman-style artichokes, lemon-herb aioli, mint dust.</p>
+<span class="text-[9px] mt-2 inline-block bg-primary/10 text-primary px-2 py-0.5 rounded font-bold uppercase tracking-widest">Gluten Free</span>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="text-xl font-semibold font-body text-on-surface group-hover:text-primary transition-colors">Polpette di Nonna</h4>
+<span class="text-lg font-serif">$15</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Heritage pork and veal meatballs, pomodoro, whipped ricotta.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="text-xl font-semibold font-body text-on-surface group-hover:text-primary transition-colors">Truffle Arancini</h4>
+<span class="text-lg font-serif">$14</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Crispy risotto balls, taleggio heart, black truffle honey.</p>
+</div>
+</div>
+</div>
+<!-- Sides -->
+<div class="lg:mt-32">
+<h2 class="text-4xl font-headline italic mb-12 border-b border-outline-variant/40 pb-4">Contorni</h2>
+<div class="space-y-10">
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="text-xl font-semibold font-body text-on-surface">Garlic Rosemary Focaccia</h4>
+<span class="text-lg font-serif">$8</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">House-baked daily, served with extra virgin olive oil.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="text-xl font-semibold font-body text-on-surface">Broccolini Arrostito</h4>
+<span class="text-lg font-serif">$10</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Charred broccoli, garlic chips, Calabrian chili oil.</p>
+<span class="text-[9px] mt-2 inline-block bg-primary/10 text-primary px-2 py-0.5 rounded font-bold uppercase tracking-widest">Gluten Free</span>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="text-xl font-semibold font-body text-on-surface">Truffle Parm Fries</h4>
+<span class="text-lg font-serif">$12</span>
+</div>
+<p class="text-on-surface-variant text-sm mt-1">Hand-cut russet potatoes, truffle salt, aged parmesan.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Desserts - Magazine Style -->
+<section class="py-24 px-8 max-w-screen-xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-5xl font-headline italic">Dolci</h2>
+<div class="w-24 h-1 bg-primary-container mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center flex flex-col items-center">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-xl overflow-hidden mb-6 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="deconstructed tiramisu in a glass with espresso-soaked ladyfingers and whipped mascarpone cream dusting of cocoa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-m0-b_fCTlQKhbE_isl8gwN7Dg4W3dNr1YQWaa5X8HbVnIUCQ5qdW-XFq1MUTFMUDSlUOtEwlAqfjOm64cDXPPRM4FeJ8eFCAZYAC6tSzSG4-QLsM2AaEBJT7_EuRuAXyB6wR5FLj1ENxI6DhAmzNn8PKSV_wSblwyIcbhqA8-byytE71hP88lu8YVURNB6GvNVYURDrcnq2U84Ul1xa6yaoA2lMEddgD2TPTpjaWzBjToR-DhrnOV2pQ5zqSFmMFZsmgVGyvDvs"/>
+</div>
+<h3 class="text-2xl font-headline">Tiramisu Moderno</h3>
+<p class="text-on-surface-variant text-sm mt-2 italic">Espresso-soaked savoiardi, mascarpone mousse, cocoa nibs.</p>
+<span class="mt-3 text-primary font-serif">$12</span>
+</div>
+<div class="text-center flex flex-col items-center md:pt-12">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-xl overflow-hidden mb-6 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="silky panna cotta with vibrant red berry coulis and fresh mint leaf on top in a minimalist ceramic dish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvjKI69NNr0LruSFRod1YH6v1tTGX994a-w1xWIZ1898ZUSTqpVxNtXDchgUDuVefK4OJ-5-Gxl_nF7L6donAYYBiXFXWh89kygjTml_ce_An4CrwI5ZPCXHVTgGy0PhwTQypyUzc6JeqpKOD8MskE_xZ711n_bIRmgREwOCNve5n1A--mUuqvYm0max568KYQ5MbC5WHkjtHl3HQpm2wftCioK_RvlQV9r0mzchKy0OfZCJGPD03nQmgwInmU4saYhe8xNTteY0Y"/>
+</div>
+<h3 class="text-2xl font-headline">Vanilla Bean Panna Cotta</h3>
+<p class="text-on-surface-variant text-sm mt-2 italic">Local honey, macerated berries, honeycomb brittle.</p>
+<span class="mt-3 text-primary font-serif">$11</span>
+</div>
+<div class="text-center flex flex-col items-center">
+<div class="w-full aspect-[4/5] bg-surface-container rounded-xl overflow-hidden mb-6 group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="scoop of artisanal pistachio gelato with crushed roasted pistachios on top in a small textured metal bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7CZ7u5W7Z4vsdm7y0MSX3433PmiqjkywrMStXo_MpvOEfLuj0mI_T9dMH_uPi6CEZXx119aQ2gWQGokFwIWr1pZoTCbs4FcuFa-eP4W0QXCb5DrlTSQtzRTBFoIYdjY-vHsOeBHRTwFt0uEB1xz41K8wR1ICiAt6rmkAkY2LqCo1sttGQ_N8nK2MsER_4STJePVlXhLfPrIYa7Dmk99KgYrhT5StFLs7cMrTM7XCsHugO7AsdWJr9KXuR32PUkMnscwnMGMNAqWw"/>
+</div>
+<h3 class="text-2xl font-headline">Artisan Gelato Trio</h3>
+<p class="text-on-surface-variant text-sm mt-2 italic">Sicilian Pistachio, Dark Chocolate, Sea Salt Caramel.</p>
+<span class="mt-3 text-primary font-serif">$10</span>
+</div>
+</div>
+</section>
+<!-- Dietary Note -->
+<section class="max-w-screen-md mx-auto text-center px-8 mt-12 border-t border-outline-variant/20 pt-12">
+<p class="text-on-surface-variant text-xs tracking-widest uppercase mb-4">A Note from the Kitchen</p>
+<p class="text-sm font-body leading-relaxed text-on-surface/60">
+                While we offer gluten-free (GF) options, please note our kitchen processes wheat. Inform your server of any severe allergies. We source our flour from organic mills in Umbria and our eggs from local heritage farms.
+            </p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fff1e7] dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-serif text-xl text-[#2c1601] dark:text-[#fff8f5]">The Digital Trattoria</span>
+<p class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5]">© 2024 The Digital Trattoria. Crafted for the love of pasta.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Privacy Policy</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Terms of Service</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Sustainability</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Careers</a>
+</div>
+</div>
+</footer>
+</body></html>

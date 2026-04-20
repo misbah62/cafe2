@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#fff1e7",
+                    "on-surface": "#2c1601",
+                    "surface-container-highest": "#ffdcbe",
+                    "on-primary-fixed-variant": "#6e381b",
+                    "tertiary-container": "#b3b3b3",
+                    "primary-fixed": "#ffdbcb",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "surface-dim": "#fed2ab",
+                    "on-secondary-fixed": "#2c1601",
+                    "on-background": "#2c1601",
+                    "primary-fixed-dim": "#ffb691",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#8a4f2f",
+                    "secondary-container": "#fed2ab",
+                    "inverse-on-surface": "#ffeee1",
+                    "primary-container": "#eda27c",
+                    "secondary-fixed-dim": "#e9bf98",
+                    "on-primary-fixed": "#341100",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#454545",
+                    "surface-container": "#ffeada",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#785839",
+                    "surface-container-high": "#ffe3cc",
+                    "on-secondary-fixed-variant": "#5e4123",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#ffdcbe",
+                    "on-secondary-container": "#795939",
+                    "inverse-surface": "#442b0f",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-surface-variant": "#53443d",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "outline-variant": "#d8c2b9",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#6c3719",
+                    "outline": "#85736b",
+                    "background": "#fff8f5",
+                    "inverse-primary": "#ffb691",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#ffdcbe",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#5e5e5e",
+                    "surface": "#fff8f5",
+                    "primary": "#8a4f2f",
+                    "surface-bright": "#fff8f5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3 { font-family: 'Noto Serif', serif; }
+        .hero-gradient {
+            background: radial-gradient(circle at center, #8a4f2f 0%, #eda27c 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary-container">
+<nav class="fixed top-0 w-full z-50 bg-[#fff8f5]/80 dark:bg-stone-950/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<span class="font-serif text-2xl font-bold text-[#2c1601] dark:text-[#fff8f5]">Settantatre</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300 font-sans tracking-wide uppercase text-xs" href="#">Home</a>
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300 font-sans tracking-wide uppercase text-xs" href="#">Menu</a>
+<a class="text-[#8a4f2f] dark:text-[#eda27c] border-b-2 border-[#8a4f2f] pb-1 font-sans tracking-wide uppercase text-xs" href="#">Our Story</a>
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300 font-sans tracking-wide uppercase text-xs" href="#">Locations</a>
+<a class="text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300 font-sans tracking-wide uppercase text-xs" href="#">Shop</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-xl text-sm font-medium hover:opacity-90 transition-all">Reserve Now</button>
+</div>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-75" data-alt="Close-up of dusting flour on a wooden table with fresh handmade tagliatelle pasta nests in soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCphTHI7m29Q9j6yRUgPNA_NjwOKPtsSJx95i0NKw-nrIMG-dKOwOeOWd_ufNmGKtV4saWc5Ziyzy47Xk2puweQItOiBHfhy-QfZHd37rz4lK2BOx3NoHKLlpRNxV50Y3yMabAIxwMeugcKHLpg0OAWTb3GlPQtHtBDnm_rw8M6qn5EFSy7bprNI1w8JE_wFk0PbyG4tiorpMsqGu8_ilWgdOSEKZgaXJp2qjrLaZqPsOAMR2X5bRi5YidpIbnvi_g1aKS9BqDaBoE"/>
+</div>
+<div class="container mx-auto px-8 md:px-16 z-10 text-white">
+<div class="max-w-3xl">
+<span class="font-label uppercase tracking-widest text-sm mb-4 block">Handmade in London</span>
+<h1 class="text-6xl md:text-8xl font-headline italic leading-tight mb-8">Settantatre: <br/>The art of 73.</h1>
+<p class="text-xl md:text-2xl font-light max-w-xl text-white/90 leading-relaxed">
+                        Named after the golden ratio of 73% flour to 27% egg, we bring authentic Italian soul to every bowl.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<h2 class="text-4xl md:text-5xl font-headline italic text-on-surface">Our Story</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                            Settantatre was born from a desire to return to the essentials. In a world of mass-produced convenience, we champion the slow, deliberate craft of the <em>sfoglino</em>. Our name reflects our dedication to the perfect pasta dough: a precise harmony of 73% heritage flour and 27% farm-fresh organic eggs.
+                        </p>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                            We source our ingredients with the same care we use to roll our dough. From DOP-certified San Marzano tomatoes to small-batch olive oils, every element on your plate has a provenance. We don't believe in shortcuts, only in the transformative power of time, heat, and hand-rolled tradition.
+                        </p>
+</div>
+<div class="relative">
+<div class="aspect-square rounded-full overflow-hidden border-8 border-surface-container-high shadow-xl">
+<img class="w-full h-full object-cover" data-alt="Vibrant fresh pasta being served with a rich tomato sauce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW_jmMI4rChCXaJ_JmN5DD5CjGXBAJDmVl_CdeHu04NvbzWc7PPnB2BWsqMt155cf74hDFHfMoNBGO1ebGiPl6K1D6MvGJrRQlNl6jUTXlqNs4m41tOPr7JikpIJqDNTBPcbZAtVQP9PXFiVgLkw9WOhfLlGlu8L28dFc_kvKjKnlAgb6NH3V_k-ASnBSgssIP1Zba_A6E7zScheHO2Q-hNh8aVgk7cckKXGmjCq9HObUFOXBZ034-GfeumUjD4ndwfjZS5jD5j4k"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Artisan Process -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-1/2 relative">
+<div class="aspect-[4/5] rounded-lg overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Professional chef hands kneading smooth yellow pasta dough on a marble surface with dramatic side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnIsE01hbx3pnffVa85EG1zsULtAAErWi639mu9mQY93T57taUIYQNjJuJ3Rih2QlKXBuXhzrf3yaD3E89vOi4wjNlJ7HmD3vT3MUJ_EO1bcvXZG4LE6DI8gq_3SdtumCmwAGe8Qjq1I2PvrcLD9opf_E-kgz0iW-cdAlTzCFxNNSfpth4Aqm4v4tV_r86LRpR8QSOhYR1MdjMY2XLUmIGKn6I5397nrtVSw8jL6zoYd_raPhaUBqyadWr8g8WKPaS2tyBPGmcA5M"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 rounded-lg overflow-hidden border-8 border-surface hidden md:block">
+<img class="w-full h-full object-cover" data-alt="Drying strands of fresh spaghetti hanging on a wooden pasta drying rack in a rustic kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO1jOsc3tTcH5dFhlqZjkRNvK3jhPulr6IlwkYTARlY9kpDOpIxWm2_2ImRZcp3nbhmjhTEheDXUmp3sjzNoMKVBlvG5kIIOC85SkEs6wuLDHbL2tpTFGa8JTD5MNCJzo7Sbzk4Ne9dtrDD3y3_ELL_pYW-9iX84fv2nLDgfkJrZCBKgYYf49WmGw-IgT8p0iNAAes8UHuP3MdGDBmttvhUpjygujJaEynYJfOyQ5TCBE6WVEb6SbzD3NrvcclIc8M0pSP0SuA2Tw"/>
+</div>
+</div>
+<div class="w-full md:w-1/2 space-y-8">
+<h2 class="text-4xl md:text-5xl font-headline italic text-on-surface">The Settantatre Method</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Our process is a dialogue between tradition and precision. We use traditional bronze dies for our extruded shapes to create the 'ruvida' (rough) texture that holds sauce perfectly, while our flat pastas are rolled to a transparency that honors the heritage of Bologna.
+                    </p>
+<div class="grid grid-cols-2 gap-8 pt-4">
+<div>
+<span class="text-primary font-bold text-3xl font-headline italic">73/27</span>
+<h4 class="font-semibold text-lg mb-2">The Ratio</h4>
+<p class="text-sm text-on-surface-variant">The definitive balance of flour and egg for superior elasticity and bite.</p>
+</div>
+<div>
+<span class="text-primary font-bold text-3xl font-headline italic">Bronze</span>
+<h4 class="font-semibold text-lg mb-2">The Texture</h4>
+<p class="text-sm text-on-surface-variant">Using classic bronze dies to ensure an authentic, sauce-gripping finish.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Local Ingredients - Bento Grid -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-headline italic mb-4">Born from the Soil</h2>
+<p class="text-on-surface-variant">Our pantry is a map of our values: quality, locality, and seasonality.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 grid-rows-2 gap-6 h-auto md:h-[700px]">
+<!-- Main Feature -->
+<div class="md:col-span-6 md:row-span-2 bg-surface-container-highest rounded-xl overflow-hidden group">
+<div class="h-full flex flex-col">
+<div class="flex-grow overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Crate of vibrant organic heirloom tomatoes in various shades of red, orange and purple at a farmer's market" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW_jmMI4rChCXaJ_JmN5DD5CjGXBAJDmVl_CdeHu04NvbzWc7PPnB2BWsqMt155cf74hDFHfMoNBGO1ebGiPl6K1D6MvGJrRQlNl6jUTXlqNs4m41tOPr7JikpIJqDNTBPcbZAtVQP9PXFiVgLkw9WOhfLlGlu8L28dFc_kvKjKnlAgb6NH3V_k-ASnBSgssIP1Zba_A6E7zScheHO2Q-hNh8aVgk7cckKXGmjCq9HObUFOXBZ034-GfeumUjD4ndwfjZS5jD5j4k"/>
+</div>
+<div class="p-8">
+<h3 class="text-2xl font-headline italic mb-2">San Marzano DOP</h3>
+<p class="text-sm text-on-surface-variant">We only use the finest volcanic tomatoes, preserved at the peak of ripeness for our signature pomodoro.</p>
+</div>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-3 bg-surface-container-highest rounded-xl overflow-hidden">
+<img class="w-full h-48 object-cover" data-alt="Hand pouring golden extra virgin olive oil into a ceramic bowl in a sun-drenched rustic kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUU1zKcDs9-TUYIKs31g3HO2or3z3NIkNsUozH2k6QQhawB3GRQK2KK7C4vbLBFKrhwEd2_2ryFddKRObn_tsHohdcw7xDJiqx0nC476UceNlZunSMIjiq_iSKFGMGTF5xi93w_vN3CmoEbdKhiIrP0mocVT-MAKNID07siw8mOo9Wr778BdJWicqGpt_lyVVyTjfIsuWmWXonL8yXKh1XaD8ksdpVFHst1DRHupLwy7K-rz_w2qbNIuXyAQLuWfuUsjaALnPQ_Fg"/>
+<div class="p-6">
+<h3 class="font-headline italic text-lg">First Press Gold</h3>
+<p class="text-xs text-on-surface-variant mt-1 italic">Organic cold-pressed oils from family estates.</p>
+</div>
+</div>
+<!-- Small Card 2 -->
+<div class="md:col-span-3 bg-surface-container-highest rounded-xl overflow-hidden">
+<img class="w-full h-48 object-cover" data-alt="Wedge of aged Parmigiano Reggiano cheese on a dark stone board with crumbs and a small wooden knife" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs7BlyQji2kGVQ0fhnOGdk-t97VQVnQ6DlHPQjLl6x-5_qEyc8zfzJFnGiAJZRl1XyYKN8KL3iOTkQQBGGCMDlmSkrpKVmDamefGfNpNLcNFLaFST80rfaJ-EldsZ9RT5x44TuLkktHkHWnlRWhun0vVy_BBznte1BucWBmi5GBT95j-DGDe-6xbocr5kNKB-ZKDY6QLlHJvKTY-1CUGsBrOpDczhRHdNb9bWumbtU4SsWFpmV2lEOhzUEXglQBarVDWiWd2Vbnz4"/>
+<div class="p-6">
+<h3 class="font-headline italic text-lg">Aged Heritage</h3>
+<p class="text-xs text-on-surface-variant mt-1 italic">30-month aged Parmigiano for unparalleled depth.</p>
+</div>
+</div>
+<!-- Landscape Card -->
+<div class="md:col-span-6 bg-surface-container-highest rounded-xl flex items-center p-8 gap-8">
+<div class="w-1/3 aspect-square rounded-full overflow-hidden shrink-0 border-4 border-white">
+<img class="w-full h-full object-cover" data-alt="Farmer holding a bundle of fresh organic basil leaves in a greenhouse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCqyGXpnYdkxhjOM-pX0Qbt33sY4-4K8U-VpDN05f47-7e6VEuXldc8b8zlCKMQm0b-Pr0pDPenRXQKwgZSH-gbLa1Qsz4rpNl2iF7Uq0Tid9Eu0BAd1fc07Ydg1Pd8DW545xih31eXKojQRIzubgTVgGrwAp3UXEMpVFOTQxXlKyDLr_cyeP6dA7Lqp8vQPwlpBThNJuqRbcKXaK3kIdlL5UO532ErKpJeEt5zAEwORb6LhHR2WPPMk8kbOrWzzYgEqdDyH_KR7k"/>
+</div>
+<div>
+<h3 class="text-xl font-headline italic mb-2">Herbs from the Hearth</h3>
+<p class="text-sm text-on-surface-variant">Our basil and oregano are grown locally, harvested at dawn to preserve the volatile aromas that define Settantatre Pasta.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Team / The Custodians -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-xl">
+<h2 class="text-4xl md:text-5xl font-headline italic mb-4">The Custodians</h2>
+<p class="text-on-surface-variant">Meet the hands that breathe life into the Settantatre philosophy every day.</p>
+</div>
+<button class="text-primary font-bold label-md underline underline-offset-8">Our Philosophy</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Team Member 1 -->
+<div class="group">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6 bg-surface-container-low">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Portrait of a head chef in white uniform with a friendly smile standing in a professional kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc_CX9sb8p0U6hGgaIQfRK2IwH1xv3vuiqqcjqbf8H4V7MzNlXaxnHqJxmzD9l-HS2nT0zkhwqXizkBcqPOi3xEigDqyxjcnVfea3MaLWcegq7NLECf_8aEAI2M1J5Ja_oXl0YnCsZIQpuQn3HlV-Almc3toRea9mnm0eQOLTBoFgrEU-qhBiTQKh4dt5VchEka0EOMLU7hf-GxV8vIEXoE85dDPWuXTi_4KOCPHZuLls2SXga7AiH8AnEO1V1ScKGFZtQxC5Wzyg"/>
+</div>
+<h3 class="text-xl font-headline italic">The Sfoglino</h3>
+<p class="text-primary text-xs uppercase tracking-widest font-bold mb-3">Master of the Dough</p>
+<p class="text-sm text-on-surface-variant italic">"We respect the 73/27 ratio because it respects the pasta. It is the physics of flavor."</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6 bg-surface-container-low">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Female sommelier in a wine cellar holding a bottle and glass, warmly lit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUFK3kAzt9KINsTDpe_PsfQki3j-6l3QbbTwhCO860oFoTaFmpm4yVTTx4FcBcuK4tdLtyU0TfbEhSxHW5hAotdy7fysdHtF-sXQKfHsA-BK4D7ioI5V_H7BaVYmig6St7S_g-ibHjGY7vCHUnWgnC-Qr9iTCp0-BRtnJLePSxJWBtyC6BpY6o6jQW38hv_sUT8JWoRcv7UG8WCICU2UBkGXNgCPlkz0dZAPDXcf51yGWAFfs9Gx9xgPumTb0hQ-XkDutsYw9bSAE"/>
+</div>
+<h3 class="text-xl font-headline italic">The Sommelier</h3>
+<p class="text-primary text-xs uppercase tracking-widest font-bold mb-3">Wine &amp; Spirit</p>
+<p class="text-sm text-on-surface-variant italic">"Italian wine is a story of soil and season, designed to dance with the silkiness of our fresh pasta."</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group">
+<div class="aspect-[3/4] rounded-lg overflow-hidden mb-6 bg-surface-container-low">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Cheerful kitchen team laughing together during a prep shift in a modern bistro" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4zB72d2ekbmiD99cKELnUCnStEBYvbYjBzZppjci3cPW_kavqCB2S2LMzYyxNLOa9WgDJy6R80zKb-LNDvLDmw0Qwu-seBfKDUGqa0zkkksgErTyob7YIyAbXXOE_9YQMN6sUa4jPcygFDMBal5lzfIef0_RbwT2lM0Ti19zs7YiPqqYMQM5nQq_xGf3qyYolIBhFZNvVcVk3gat26fWxjsrJ2AY4HdpD4mtf0fQkbDPqBO6KkhBFnQHurd8h9yYKGiWIYfA8nAY"/>
+</div>
+<h3 class="text-xl font-headline italic">The Settantatre Collective</h3>
+<p class="text-primary text-xs uppercase tracking-widest font-bold mb-3">Community &amp; Service</p>
+<p class="text-sm text-on-surface-variant italic">From the prep kitchen to the front door, we are united by a love for the craft and the guest.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA / Reservation -->
+<section class="py-24">
+<div class="max-w-5xl mx-auto px-8 text-center bg-surface-container-highest rounded-xl p-16 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-container via-primary to-primary-container"></div>
+<h2 class="text-4xl font-headline italic mb-6">Experience Settantatre</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto mb-10">Dine with us and discover why the perfect ratio matters. We recommend booking in advance for our dinner service.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-xl font-bold hover:opacity-90 transition-all">Book a Table</button>
+<button class="bg-white text-primary px-10 py-4 rounded-xl font-bold border border-outline-variant/30 hover:bg-surface-container-low transition-all">Explore the Menu</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-[#fff1e7] dark:bg-stone-900 w-full rounded-t-none">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-serif text-xl text-[#2c1601] dark:text-[#fff8f5]">Settantatre Pasta</span>
+<p class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60">© 2024 Settantatre. 73% Passion, 100% Tradition.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all" href="#">Our Story</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all" href="#">Shop Pasta</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all" href="#">Sustainability</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all" href="#">Careers</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">local_dining</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
